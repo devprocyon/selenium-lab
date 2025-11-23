@@ -1,0 +1,12 @@
+# IDE
+.vs/
+.vscode/
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# NUnit
+*.VisualState.xml
+TestResult.xml
+nunit-*.xml
